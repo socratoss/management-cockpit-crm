@@ -1,0 +1,24 @@
+[tool.poetry]
+name = "management-cockpit-crm"
+version = "0.1.0"
+description = "Management Cockpit CRM with SCD2"
+authors = ["Your Name <your.email@example.com>"]
+license = "MIT"
+readme = "README.md"
+
+packages = [
+    { include = "cockpit" }
+]
+
+[tool.poetry.dependencies]
+python = "^3.13"
+django = "==5.2.5"
+djangorestframework = "==3.16.1"
+pytest = "==8.4.1"
+pytest-django = "^4.8.0"
+psycopg2-binary = "^2.9.9"
+django-environ = "^0.11.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
