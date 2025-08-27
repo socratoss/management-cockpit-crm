@@ -1,0 +1,82 @@
+[
+  {
+    "model": "core.entitytype",
+    "pk": 1,
+    "fields": {
+      "type_code": "PERSON",
+      "name": "Person",
+      "description": "Individual person entity (natural person)",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.entitytype",
+    "pk": 2,
+    "fields": {
+      "type_code": "INSTITUTION",
+      "name": "Institution",
+      "description": "Institutional entity (legal entity, corporation, organization)",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.entitytype",
+    "pk": 3,
+    "fields": {
+      "type_code": "FUND",
+      "name": "Investment Fund",
+      "description": "Investment fund or collective investment scheme",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.entitytype",
+    "pk": 4,
+    "fields": {
+      "type_code": "BROKER_DEALER",
+      "name": "Broker-Dealer",
+      "description": "Brokerage firm or dealer in securities",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.entitytype",
+    "pk": 5,
+    "fields": {
+      "type_code": "CUSTODIAN",
+      "name": "Custodian",
+      "description": "Custody provider for securities and assets",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.entitytype",
+    "pk": 6,
+    "fields": {
+      "type_code": "BANK",
+      "name": "Bank",
+      "description": "Banking institution",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.entitytype",
+    "pk": 7,
+    "fields": {
+      "type_code": "EXCHANGE",
+      "name": "Exchange",
+      "description": "Trading exchange or marketplace",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.entitytype",
+    "pk": 8,
+    "fields": {
+      "type_code": "REGULATOR",
+      "name": "Regulatory Body",
+      "description": "Financial regulatory authority or government body",
+      "is_active": true
+    }
+  }
+]

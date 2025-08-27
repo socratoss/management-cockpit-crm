@@ -2,8 +2,7 @@
 name = "management-cockpit-crm"
 version = "0.1.0"
 description = "Management Cockpit CRM with SCD2"
-authors = ["Your Name <your.email@example.com>"]
-license = "MIT"
+authors = ["sliadniev.danil@gmail.com"]
 readme = "README.md"
 
 packages = [
